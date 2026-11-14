@@ -10,5 +10,4 @@ print(c//d) #3
 print("hello",end=" ")
 print("world")                #hello world
 
-
 print("sujal","negi","khushi","rawat",sep=" loves ");  #sujal loves negi loves khushi loves rawat
