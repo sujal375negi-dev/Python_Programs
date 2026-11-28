@@ -1,5 +1,8 @@
-l1=[1,2,3,4,5,6,7,8,9,0]
-for i in range(0,10,2):
-    print (l1[i])
+def result(x):                             # program to find factorial of any number
+    if(x==0 or x==1):
+        return 1
 
+    return x*result(x-1)
 
+x=int(input("enter a number"))
+print(result(x))
