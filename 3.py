@@ -1,0 +1,6 @@
+num=int(input("enter a number"))         # store 1 to till num as  i : i*i pair in a dictionary
+dict={}
+for i in range (1,num+1):
+    dict[i]=i*i
+print(dict)
+
